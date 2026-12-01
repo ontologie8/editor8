@@ -1,0 +1,527 @@
+{
+  "scope": "D:\\srv\\github\\ofunk\\ontologie8\\editor8",
+  "id": "github-ofunk-ontologie8-editor8-c549f659",
+  "documents": [
+    {
+      "documentId": "668f6ce75538e63106b024f8d6ca61754dd2bf0b98af98572f5341ccc45d3400",
+      "revision": "1d197bc93cd8f85a96738ff79f861bc88dd6e6b3c211eb9cdb2d789af55654d5",
+      "generation": 1,
+      "kind": "agent-instructions",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\AGENTS.md",
+      "path": "documents/668f6ce75538-AGENTS.md",
+      "originalContentHash": "43ae85b3914272d8a6d4587156e1728d76be9b21f06c979b9218813183db767b"
+    },
+    {
+      "documentId": "8736fd87a8e21ba4e5deba23ae9819c3d40535742fdb6f13402b6d975b920169",
+      "revision": "426abf99b52911e13e591d31b5d5472034c2de74381136d604017c7b8cac3646",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\operator-identities.md",
+      "path": "documents/8736fd87a8e2-operator-identities.md",
+      "originalContentHash": "ee13ca92aeac7a2d75c0d1085a02f011a35cba70e1908bca790bf5c27e10bac7"
+    },
+    {
+      "documentId": "d0c83868b74e84652f588fa8858af080a55197b612b5af7da7d70039593f2243",
+      "revision": "c1a8eb01da3ac04dd2f13727266d2b430503d8a0f2df402f9fa07ce9340bbc4b",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\allgemeine-rdf-pflege.md",
+      "path": "documents/d0c83868b74e-allgemeine-rdf-pflege.md",
+      "originalContentHash": "5c23e795654376891fa5223c236c83b7261509633b2f8bf1629f26e122bda5b4"
+    },
+    {
+      "documentId": "9b1a1548f32ec2167ac57473c07cae8c3a1654f450a53a6700008387a43e9847",
+      "revision": "c9cb9e999a0c8abc04bcb0e0acaad61421058e15a251e1304ded44ffa5831969",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\auto-ontology-modelle.md",
+      "path": "documents/9b1a1548f32e-auto-ontology-modelle.md",
+      "originalContentHash": "37868c92aebbb5b9481bc833e9f2909a7f96d55053528f03e9deabb2ed211886"
+    },
+    {
+      "documentId": "834a9d57cbe019a23f933bee2e56c92e5fb5af153dc5c0ecf03233fd61fc6a68",
+      "revision": "aefa4830ab47c7f1cb50121a823c5abf89a407ce44679f7395d552344f780eb8",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\auto-ontology-oracle.md",
+      "path": "documents/834a9d57cbe0-auto-ontology-oracle.md",
+      "originalContentHash": "88cb48cef42cca29d6dbac212593d02cf1ebebfee2875ca8e6cdbcde43697f59"
+    },
+    {
+      "documentId": "d7f83f49f9de7762206b6c214c678ae274b8293137200d15d2837ad81463ebc9",
+      "revision": "48f4ffde22bc437f165cfbf4824df257a023afa3c564c16456cf2a554b133125",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\einstieg.md",
+      "path": "documents/d7f83f49f9de-einstieg.md",
+      "originalContentHash": "64ac43da0a7b4d93a16ae871bbfda3469f62b92e199b6878c631e1005264bc36"
+    },
+    {
+      "documentId": "825231bb92d82cc51a89cbf19d44e3c7c7a19ae65f5849c849b5d9dc379c3eda",
+      "revision": "95217c3b1c5f0300edaa98c73f474ffcb3def13a9ba10153e526fc810f9b7056",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\fehler.md",
+      "path": "documents/825231bb92d8-fehler.md",
+      "originalContentHash": "8c9606b98a4565f8b67d135bd044fad1371d1a5ca6f2e86de4b41a38e32f0c4e"
+    },
+    {
+      "documentId": "6d2cbd09f05abe76fd5de8e12628fca23e05c909663cdd47b6d046030d60e49f",
+      "revision": "1435111951e4f2251ed3f8bbe147fed761784125579b91126d4a3dc088f21671",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\felder.md",
+      "path": "documents/6d2cbd09f05a-felder.md",
+      "originalContentHash": "2ba90a8a216bfdeca864f2ef5d7934820761b35db5f26e620774c8129f254557"
+    },
+    {
+      "documentId": "e5506bb73164cf75ceeb00cd35191d77d379cd7568ad4ed9b8876dd182714f28",
+      "revision": "e22334cda9238ca4306e2567b4a20ee4a7f3e9d6acabc08882558714a1c0d76c",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\modell.md",
+      "path": "documents/e5506bb73164-modell.md",
+      "originalContentHash": "ea77f7bc4f40c398af0818d382562ec52fdc8c215896542e7a5c7c1ada32c73b"
+    },
+    {
+      "documentId": "d6039e727998f3bff59a3711b12eb537dededc5c9ac18501d5b8d075088e688f",
+      "revision": "ac2ec9197489df87127881577c17ac26df8b8101dbd48030fcd8ddda779f9734",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\pflege.md",
+      "path": "documents/d6039e727998-pflege.md",
+      "originalContentHash": "9d01ee95e2100a05a7273625eeaf41dbab3b7a181a4c2e4907ac36ad6c1ebe8d"
+    },
+    {
+      "documentId": "92408bd245c0376ba9528b04a3b6b712a3b6871ee7b1b3a406ce4e14d12b96d1",
+      "revision": "b2e48cd38a6a0a04e810c38ee0c53ebbd3edd24cbf0e80bcef58677ed29c13c7",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\pruefen.md",
+      "path": "documents/92408bd245c0-pruefen.md",
+      "originalContentHash": "fd35cdbad6685424e92a403a47b1a1d0ac7172489432b59e7247267e4c7ce5a8"
+    },
+    {
+      "documentId": "5c8c5c1f5049c45913bc7ce020dc900a60ad587310cdf3b91b2a867ae3cc8b17",
+      "revision": "e384dadc07f292955c5f7cdfecdc57af9bb20075d2598e1550085ffe3bdd9a19",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\README.md",
+      "path": "documents/5c8c5c1f5049-README.md",
+      "originalContentHash": "77962ea30f30a74a60112c624372aa8f314b3098bd05ac07bfe132108a07b98c"
+    },
+    {
+      "documentId": "0d9c062993d56fe19e8c586a7c99c167ba0edbc312af94cf649f2b3b1c7def22",
+      "revision": "071f06e8d894b22121aecb2621cfbc268e3d14ed0d7714e0f993f7f3b811f237",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\rollen.md",
+      "path": "documents/0d9c062993d5-rollen.md",
+      "originalContentHash": "5d24ca6b602b66272a01a55395b890d230a6e38ea7bb3873069f9b6ce8a283ed"
+    },
+    {
+      "documentId": "f0b00f2d80f27da242ec8b6f4f30427da1fe0f72f7ec2be7a7608e6e4b770a8d",
+      "revision": "b62a73c4f224c3c9cf2bb08637427daeac4e4b3dc9947fcdd56d6c04e0b37fc8",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\sharepoint.md",
+      "path": "documents/f0b00f2d80f2-sharepoint.md",
+      "originalContentHash": "d8dc04a620ff28167532ed03a71abb15a1d09489683be20697f7e5b5c8262f2b"
+    },
+    {
+      "documentId": "74b2010c0d9f7e7fcc251802c12a9c22d9072d71f40b01b21163a483273a8578",
+      "revision": "139bb6d99ef105ec1b184ef7d020ad5f7c599ea5b77e00b3aebe65a686785ca1",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\teams-arbeitsraum.md",
+      "path": "documents/74b2010c0d9f-teams-arbeitsraum.md",
+      "originalContentHash": "67c39d65e712c1f135ca5050a3d131e602eb732db18ebd008dfcac181bd4902e"
+    },
+    {
+      "documentId": "4c26bef0988678cc1bc1485c9304bb9b1c9d0290d7e724efb3c728b1c9051907",
+      "revision": "d431d88b690f45d95a1a3d73dea61db9902dbbc879fd60513814c06a3405f58e",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\product\\ueberblick.md",
+      "path": "documents/4c26bef09886-ueberblick.md",
+      "originalContentHash": "7ef8eaf54ac19f0789e8c80e42c55df44cd91f876a3e2aaf8ac4c5eb24b205cd"
+    },
+    {
+      "documentId": "0bd2ba09f950917e39bf249cb22d0e80ed309d24ebfbcf92bd2ecc6bc0679d20",
+      "revision": "a288a1e0b2bbbfba53ed3ce2883c394ec1b4494dc95f4886c5a16a6f19c0527e",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\research\\2026-10-03-ontology-training.md",
+      "path": "documents/0bd2ba09f950-2026-10-03-ontology-training.md",
+      "originalContentHash": "0807feb7da2c0644001d7eec4e82875c34234365ef051899e98e2106d28cf403"
+    },
+    {
+      "documentId": "8adaeed64016f41c04f58cf4dc07ef687d9f31d71948c9fa4159d8dca00b1983",
+      "revision": "7520181a63769ac4b3211374b0b1e31ec0c6469c2ce868d272095b518034ed71",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\research\\2026-10-06-editor-scope-semantic-books.md",
+      "path": "documents/8adaeed64016-2026-10-06-editor-scope-semantic-books.md",
+      "originalContentHash": "18be7b817c0231b57dbbea714d773aa871d22988ec78057b360a6068b6d2b6b3"
+    },
+    {
+      "documentId": "75ee9bab462733a5a38148ed51d9cbf7d1147d2ef1fb7473467659edb47e392e",
+      "revision": "7c10837f8e3dd226daf3e8ccda64c09c3ff042c5b8d31628114127ed3e9372e6",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\usage-report.md",
+      "path": "documents/75ee9bab4627-usage-report.md",
+      "originalContentHash": "a8e4c98991d00c62e2d5c8e892f9469c4cbcb23005a2d7ddc86fe667e5d9cc26"
+    },
+    {
+      "documentId": "906e49be705cd8081cbe667ea560b81849b43ea7a5fbebdf2e6c518fa7341f55",
+      "revision": "ce73ab24e3be48a1b016c903d175fccf67e475fcaf0a2622f6f4059260e5f84c",
+      "generation": 1,
+      "kind": "startup-anchor",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\instructions.ttl",
+      "path": "documents/906e49be705c-instructions.ttl",
+      "originalContentHash": "6a1758f59c10987598168909f009b4527f511e050437ead5607b0e34d33fd084",
+      "historicalSource": true
+    },
+    {
+      "documentId": "db22d2c8cab08f086ec40f99d9efbe83ff50e204c68f665a73604f9c707b2266",
+      "revision": "0fb27a2d02c6c1be419153dfdb6eb473e83c3b910073339be93d2b94da3bfa88",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\LICENSES\\README.md",
+      "path": "documents/db22d2c8cab0-README.md",
+      "originalContentHash": "6acdb8c4f9c641c38ee3f8bffca36189d7f3c6f3b33128f435ecd5ea01b1e07e"
+    },
+    {
+      "documentId": "8210fd540cf7a8b436d96408a74893bf083f2eb5174bcde31d4daf2ca472a431",
+      "revision": "c55581a0de6f831c6d6b04a4c4d02e79cc8cca8c76ca23e8a2bf39c6ef654b1b",
+      "generation": 1,
+      "kind": "project-rdf",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\rdf\\knowledge.ttl",
+      "path": "documents/8210fd540cf7-knowledge.ttl",
+      "originalContentHash": "05fb2f4e6f187c5e8363f44c01c91af907e1ecafc1fabba6ed547149983d0dcb",
+      "historicalSource": true
+    },
+    {
+      "documentId": "698f90e3ce5b742cb24665ff5b6e15da8a82188a7a2371823f2b78feac4b7418",
+      "revision": "276cb173889f7b458cd165744e49e9cfef9a2cfa10d305172954dce87c33c5fd",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\rdf\\README.md",
+      "path": "documents/698f90e3ce5b-README.md",
+      "originalContentHash": "d102c72de83531ecb30a1dbe335f61f2f8f18a10169052123bfc0f396a20e6e6"
+    },
+    {
+      "documentId": "40424f8a0b5d7eb7db558e2e500045e7d0f1e83a05eb9d166c11f5f4f6cf5b28",
+      "revision": "0d660eb186d8282343380f277665da8d29f676ffa3362a19a5bce8ed6bae28de",
+      "generation": 1,
+      "kind": "project-shapes",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\rdf\\shapes.ttl",
+      "path": "documents/40424f8a0b5d-shapes.ttl",
+      "originalContentHash": "b39e27266efe8fd1d833a5d30a90d6fadce53bf99e22d10d6ca2c3889a3ca897",
+      "historicalSource": true
+    },
+    {
+      "documentId": "d8fb368a21cbaec2d188c55221bf714246881f8bac38454cc7078b032beda501",
+      "revision": "4a3ec3146447e5d8fb737d4766929646f6424c19c997a832e2fada45d75058a7",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\README.md",
+      "path": "documents/d8fb368a21cb-README.md",
+      "originalContentHash": "05b9da51d91329a986e157d07d21138eb03ac8b557328f7460d7ae2ed8381f76"
+    },
+    {
+      "documentId": "4708ef5ff77d602314a3e0108de6d3bc7b747a264f4d933c4cf775cf999ecc51",
+      "revision": "8110328d5bdf0769e48706488ceb1098a048509a7abe09acc10d5f44246ab266",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\SECURITY.md",
+      "path": "documents/4708ef5ff77d-SECURITY.md",
+      "originalContentHash": "c46f24988773068944e708c5dc9aee6e6f9a3e16bfb97ff059db6078a7790858"
+    },
+    {
+      "documentId": "c1ce612c06d4ed3d7c4531844efc971a452ec36da9a839d6c12aa4f1a3d94b71",
+      "revision": "05ad2ea27cc61a0bc6f9c78e7eda64c3ddd77ec2e6efb4e7ee01b07e1d171cd7",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\sharepoint\\README.md",
+      "path": "documents/c1ce612c06d4-README.md",
+      "originalContentHash": "c863960deb737f5730d16e5ad7a95709811291da0db02c532a085d853f9e48a1"
+    },
+    {
+      "documentId": "1b45fefbb3a6312779436dbef959294be4ad7e1ca4bb1140f2ab7188100ca4e9",
+      "revision": "3d15afa423f324a5d78ed3c815086a1501fa9e09692ac2c999c7aa96938be6e8",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\TRADEMARK.md",
+      "path": "documents/1b45fefbb3a6-TRADEMARK.md",
+      "originalContentHash": "af6c4316952889e1fea0b2a7ce6685162992bb4f5e050e5b7e51f426da9a705f"
+    },
+    {
+      "documentId": "417284a3519f8468d7007d1dc7d86260568ffa34226ec99799454717c68f51d1",
+      "revision": "8d40d2ef5b0f9d903a283c3032935de1f5b8f69d4837e79fc3c6c2fb20924364",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\training\\course.md",
+      "path": "documents/417284a3519f-course.md",
+      "originalContentHash": "a415df8efd5c8f3aa98190875360e13816da7132d86fd35abe100cbaa7cd52df"
+    },
+    {
+      "documentId": "db1257312671ebb975f7844c182456878cf410ddcadc5fd26d3b8f689c423526",
+      "revision": "cbd9f758c653a334300cf4284e018c934cb6a60db247bb3a42adc82ab10db46d",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\training\\README.md",
+      "path": "documents/db1257312671-README.md",
+      "originalContentHash": "e1b1e10b7c957981d2f0abe27f8ead05da6a6720ebf097fee72baa569a87f969"
+    },
+    {
+      "documentId": "dcc82014eb60e38a7ff332ebf44a2c47f73a21900f5c4205e4873276db199f93",
+      "revision": "512dc70dcfd738dfb95a41cbdf45c0f75d83be6aba924269874720a688ebf86a",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\AUTHORS.md",
+      "path": "documents/dcc82014eb60-AUTHORS.md",
+      "originalContentHash": "67f23ac856f731987d35767324bd0162645f3b603a7c490475bacc338bc3bda6"
+    },
+    {
+      "documentId": "01b4107ef33f58b52f1dfb30ee0ce92aac052cc2b1e036f673fb37a8e3f7621c",
+      "revision": "14ba3bc3c8df8d20d30709099a1ae660551da1671ea8bc5a73e5f8e77122520d",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\CODE_OF_CONDUCT.md",
+      "path": "documents/01b4107ef33f-CODE_OF_CONDUCT.md",
+      "originalContentHash": "a142f31588b2905804f35623114b791ea2e4407f1d232721b7736867857feccd"
+    },
+    {
+      "documentId": "b79c67bd1dca1076d3b0f91116614d2face7868425053b6e3c62be80f7473419",
+      "revision": "cc4a2d57a3fc71e16e815e8aab72030fb7ae156cfca189d958ee76dac66147f3",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\CONTRIBUTING.md",
+      "path": "documents/b79c67bd1dca-CONTRIBUTING.md",
+      "originalContentHash": "e53e3c5cc4f37f20a18b3bf837c6e594c1a7ffe5ad69ca031d65d88402bf19a5"
+    },
+    {
+      "documentId": "49edee8e4829d074892e3c9226cefa73bfa3d842b77da0784ffa6cc2bb4f4084",
+      "revision": "3a146eba2269787a11816f6fc95b44e57948e4662e7682ccba59a36bff341ef6",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\DESIGN.md",
+      "path": "documents/49edee8e4829-DESIGN.md",
+      "originalContentHash": "ea741e96d45c063e45a27009379d5a763a54a0c3b9328d4f0797ef9f1102ae38"
+    },
+    {
+      "documentId": "a2e654f8f187c646479ed50da0ddb176d8add7354074715feeec42992cab10f3",
+      "revision": "74ca587348e1cb521adbb7481827da4427beb570d8163083d4a7bc32c15b7897",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\custom-domain.md",
+      "path": "documents/a2e654f8f187-custom-domain.md",
+      "originalContentHash": "3f089225ef0cca3146f7f34761420fa006e8f6d5ec879969d6f3066dbf0a31d2"
+    },
+    {
+      "documentId": "8bed08055f1d2447e1e5af92c1bae6c1344ee90b53eaa76d8bb8f2bf0563de4b",
+      "revision": "2663bef8e65f20b617a5e1bbfa01d7b090c89f8932c480404d3fdb29d9c31f96",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\data-contract.md",
+      "path": "documents/8bed08055f1d-data-contract.md",
+      "originalContentHash": "e64c2b3d2d59446a9259063fbfebb8f44af3fc974f96dd0389b9a3836176dff3"
+    },
+    {
+      "documentId": "cc95459bfec45c2d73ee8ca4df648b3360bb88bb7d44fcba7df86e15b53365b3",
+      "revision": "7da93f0fce0087c9137fdc564b34af167a5ea3b0eb28a1ab21a3d4ececb7756e",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\data-repositories-and-users.md",
+      "path": "documents/cc95459bfec4-data-repositories-and-users.md",
+      "originalContentHash": "94dbdf88804d344de71630772204ad961796243094090166457b37429b154ad2"
+    },
+    {
+      "documentId": "753aa757e80b56d9a5056700e13721e9b5ffc41649baaeec63a1b8106ece5078",
+      "revision": "89bac666b67e302b26f1b30f0094cd18b8dd630ea4ef9f51cc6cccfa0e2c2d3b",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\design\\microsoft-reference-audit.md",
+      "path": "documents/753aa757e80b-microsoft-reference-audit.md",
+      "originalContentHash": "82b6676c7d763673073d0a0bc057031f64bba654b1176ff08b708d4f325433e9"
+    },
+    {
+      "documentId": "a7dfd556272f13b9dde2ccb495af76a94d4903f6d645311bc77aad6519d30c1c",
+      "revision": "a29361c424d77068d02781b62c2123e7c2033aff0a2d4776eb3a147e2f053192",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\development\\bearbeitungshilfen-pruefung.md",
+      "path": "documents/a7dfd556272f-bearbeitungshilfen-pruefung.md",
+      "originalContentHash": "fe427acc848c4789a3076a4a7b4047596375e73250a9b55bf090c0c5fcd99081"
+    },
+    {
+      "documentId": "ba8ba3d9e84aabd4f374a6fc582ccaf9facf8f5c1050762cb23b531e001da3a9",
+      "revision": "1052739d1ba5e9f60e37cfdf581804088e7c48d84b768070707912b5dd63b186",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\development\\eigenstaendige-funktionen.md",
+      "path": "documents/ba8ba3d9e84a-eigenstaendige-funktionen.md",
+      "originalContentHash": "7e9be3ae4e7a561fd057b7d2cac7a0adf4086966f56aff6c3abe35927d3461bd"
+    },
+    {
+      "documentId": "eb5978643c90d88a99a101e4e4c2a2fca0a8a26ae9b280c57e281897e9437a37",
+      "revision": "1ba4d44d525d2ae556e5a2112972fcba1bff3a89256873e627552412b7f3f7e8",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\development\\README.md",
+      "path": "documents/eb5978643c90-README.md",
+      "originalContentHash": "0667af591d53182567fc680def0f05528cf87e3e8c8516eed18db156f49d24f5"
+    },
+    {
+      "documentId": "dfcee9131e0d68eb77b8146d5c28bd2e19e28a912005b0502c48a7674577d57b",
+      "revision": "06611340b912b5a0edcfca44d184b1d2bde08dfd43da8b77ce7b3bd0ba0513e1",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\development\\shared-graph-service.md",
+      "path": "documents/dfcee9131e0d-shared-graph-service.md",
+      "originalContentHash": "39f820cb1c52ed44f12a91b7429a52806a5de29a2c77fc706485301a81a62b81"
+    },
+    {
+      "documentId": "b5c341272f490c18dcf71ebe8605ff8b23c3fd28dbc58c71ebce1e2dc84bb253",
+      "revision": "322b5ce9f5e0365cae9acf56de7e9dd6c81ce07f50cf543e3ea73d9417da8f3a",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\development\\sharepoint-migration.md",
+      "path": "documents/b5c341272f49-sharepoint-migration.md",
+      "originalContentHash": "2f1f9c5f4a32cfe5e0f2dff65dd3c171f7294e455c9091b2bdc1f46085e2c820"
+    },
+    {
+      "documentId": "205c5a4398d47ed2a7142a78e67f82a8276a0be9a669b5b611a2e83d2f2e7144",
+      "revision": "6250cfabf644452a37a86272865f0089e14f72304f66bd84ee701ca36b12b69a",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\editor-hosting.md",
+      "path": "documents/205c5a4398d4-editor-hosting.md",
+      "originalContentHash": "b528b4d4c35c27837bc55202a259c075ef3fbe7eefb4113242078f3985df303e"
+    },
+    {
+      "documentId": "a2a76083e582e8048ba311350b0ff0330be5c25c46b5a0ce071979d09239d102",
+      "revision": "2a0991d3a643d5136ba0147303bf26d36d55cecb96c5c88e62a5f7727b235483",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\editor-integration-ci.md",
+      "path": "documents/a2a76083e582-editor-integration-ci.md",
+      "originalContentHash": "59891403183e3bfbc039db7ab4aeef088512bdf2b55ae756d5093aabeb94f670"
+    },
+    {
+      "documentId": "ac237a1a06a971b06463f7caec20ad08a3d10174218f507a37238278622e9f2f",
+      "revision": "201709ebd65c6c6823e6c53da06a60465f9175e4dbde6a2de68d2b5f319b98a5",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\editor-produktstand.md",
+      "path": "documents/ac237a1a06a9-editor-produktstand.md",
+      "originalContentHash": "5ca8815fcd13cc9f6da6b6027dcdf9b17df6365e0b8d664e03030d79c0857d6b"
+    },
+    {
+      "documentId": "51b092f7aa9b7898a4ed2c5c67bb05eaec15eceff79b38984b7c38c989388d31",
+      "revision": "3908f9642994ce07dc89fbd0080f9c47a9d0c6d682d42da655ee5b216582b9f1",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\editor-roadmap.md",
+      "path": "documents/51b092f7aa9b-editor-roadmap.md",
+      "originalContentHash": "8c6fccadf334da5f0601563dcdb7b036d2d5568be85ec66b90cb990e375dd84a"
+    },
+    {
+      "documentId": "b4a34df5c5311add2928b1f2d5744467127b70c2be81315f9964b1f5f34dc983",
+      "revision": "00e880f7f8c004130a64b34e69ae56f4097abcbc2a799764d6ee705fcd93cdf2",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\editor-user-onboarding.md",
+      "path": "documents/b4a34df5c531-editor-user-onboarding.md",
+      "originalContentHash": "bd46d087725255ddbc7349448444d2beaec973a4a77ad9aafcaa5807de8cbbf5"
+    },
+    {
+      "documentId": "3f5663eae8956ca968598d91308324e78778d0aa1498f578d1c17bbaf41c754c",
+      "revision": "e93465ff7078ba1c10a667b79b102d6d1cda13c11228ed7f059b394d758eb2d0",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\editor-ux-audit-2026-09-29.md",
+      "path": "documents/3f5663eae895-editor-ux-audit-2026-09-29.md",
+      "originalContentHash": "7dec99757978fdd719dcda577685141d54cd1d402fea5f5206f1924b98c5e98e"
+    },
+    {
+      "documentId": "c5beec6362c62e8e1eb664bfee7a1dfd118361d16ec1128edd648a1e2fda87a4",
+      "revision": "513e617fa84593880c0d2d2b295a063f1dfd8bb5f712081f32c0fc608a31c984",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\github-app-ownership.md",
+      "path": "documents/c5beec6362c6-github-app-ownership.md",
+      "originalContentHash": "14b5e209c87438423a3026c7279500f774ac740c3b82da0e8b38c13cf02db494"
+    },
+    {
+      "documentId": "3b027a46d5e6b0b251a2605b09bf73deb92a518857eeffaa7c44e44b93e7cf9e",
+      "revision": "d6c2afeee3fce57863b28b785d9e6b7ef9746ef3a4c8585c0dd859029823ffeb",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\iam-implementation.md",
+      "path": "documents/3b027a46d5e6-iam-implementation.md",
+      "originalContentHash": "4eab87d8c7138095b21bcfcb82273d9895e693db3051d58e525379cc0b1351ca"
+    },
+    {
+      "documentId": "6a525cc6de77d083a22643eb62ec3d42a8353eaf49bde07554e0153373368368",
+      "revision": "2f95f785c3c1c173cda438b3cefa165c2e79f2299327e4f8b6d9db92e4d9b628",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\iam-zielbild.md",
+      "path": "documents/6a525cc6de77-iam-zielbild.md",
+      "originalContentHash": "551f3c52dbd4bcd13efc471b4b326dfbbce1eb93caceb6c8a47f7d380d48ec68"
+    },
+    {
+      "documentId": "36b4229f56e57aa9ba23bcf415f7fbd4931db7b8cf228e7868002d3820774cd8",
+      "revision": "00f9755e9060c43f224a627685a0ad79e7d619388cd8d582d032ceb384aa7f74",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\editor8\\docs\\migration.md",
+      "path": "documents/36b4229f56e5-migration.md",
+      "originalContentHash": "6d03b86d7d2f26441858b6fb950b455e60081c797ebb6034a83d9af459a5db78"
+    }
+  ],
+  "rules": [
+    {
+      "id": "project-rule-1",
+      "label": "project-rule-1",
+      "path": "rules/project-rule-1.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 1,
+      "skill": null
+    },
+    {
+      "id": "project-rule-2",
+      "label": "project-rule-2",
+      "path": "rules/project-rule-2.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 2,
+      "skill": null
+    },
+    {
+      "id": "project-rule-3",
+      "label": "project-rule-3",
+      "path": "rules/project-rule-3.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 3,
+      "skill": null
+    }
+  ],
+  "skills": [
+    {
+      "id": "local-workflow",
+      "uri": "urn:local-project:github%2Fofunk%2Fontologie8%2Feditor8:skill:local-workflow",
+      "description": "Local project instructions and active documentation",
+      "tasks": [],
+      "pathPrefixes": []
+    }
+  ],
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk\\ontologie8\\editor8"
+  ]
+}

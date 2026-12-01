@@ -1,0 +1,1718 @@
+{
+  "date": "2026-12-01",
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk\\ontologie8\\editor8"
+  ],
+  "scope": "D:\\srv\\github\\ofunk\\ontologie8\\editor8",
+  "files": [
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/01b4107ef33f-CODE_OF_CONDUCT.md",
+      "target": "documents/01b4107ef33f-CODE_OF_CONDUCT.md",
+      "sha256": "c0493d9a692c0fa54b9e64b8d2e070b7bbead0fa6ca60ebfe0537caeefe91ba1",
+      "bytes": 610
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/0bd2ba09f950-2026-10-03-ontology-training.md",
+      "target": "documents/0bd2ba09f950-2026-10-03-ontology-training.md",
+      "sha256": "0807feb7da2c0644001d7eec4e82875c34234365ef051899e98e2106d28cf403",
+      "bytes": 3201
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/0d9c062993d5-rollen.md",
+      "target": "documents/0d9c062993d5-rollen.md",
+      "sha256": "0e62e0410fdb50a7cbefba36a0b2d87ea036e41698187d92d6e6f18c14ca26be",
+      "bytes": 1308,
+      "originalSha256": "5d24ca6b602b66272a01a55395b890d230a6e38ea7bb3873069f9b6ce8a283ed",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/1b45fefbb3a6-TRADEMARK.md",
+      "target": "documents/1b45fefbb3a6-TRADEMARK.md",
+      "sha256": "7e8c6b6be8cb37722164bd4044e8a1ad5c0276ae5574a9f1ff14ba82055a1ec9",
+      "bytes": 1128,
+      "originalSha256": "af6c4316952889e1fea0b2a7ce6685162992bb4f5e050e5b7e51f426da9a705f",
+      "linkRebasing": [
+        {
+          "from": "NOTICE",
+          "to": "../../NOTICE"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/205c5a4398d4-editor-hosting.md",
+      "target": "documents/205c5a4398d4-editor-hosting.md",
+      "sha256": "1f7a6e8d08b6dcc436b514d83e985621828a34d7e9b8186368b9dd681bdf32a9",
+      "bytes": 29863,
+      "originalSha256": "f8531007cfe96c66827aa7450eb11bdfd361ce6d61df7fae1b055a9a878596ec",
+      "linkRebasing": [
+        {
+          "from": "development/sharepoint-migration.md",
+          "to": "b5c341272f49-sharepoint-migration.md"
+        },
+        {
+          "from": "iam-implementation.md",
+          "to": "../../docs/iam-implementation.md"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": "../../docs/github-app-ownership.md"
+        },
+        {
+          "from": "custom-domain.md",
+          "to": "../../docs/custom-domain.md"
+        },
+        {
+          "from": "editor-user-onboarding.md",
+          "to": "../../docs/editor-user-onboarding.md"
+        },
+        {
+          "from": "iam-zielbild.md",
+          "to": "../../docs/iam-zielbild.md"
+        },
+        {
+          "from": "usage-report.md",
+          "to": "../../docs/usage-report.md"
+        },
+        {
+          "from": "../Dockerfile",
+          "to": "../../Dockerfile"
+        },
+        {
+          "from": "../scripts/register_github_app.py",
+          "to": "../../scripts/register_github_app.py"
+        },
+        {
+          "from": "../scripts/recover_github_app_secret.py",
+          "to": "../../scripts/recover_github_app_secret.py"
+        },
+        {
+          "from": "editor-integration-ci.md",
+          "to": "../../docs/editor-integration-ci.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/36b4229f56e5-migration.md",
+      "target": "documents/36b4229f56e5-migration.md",
+      "sha256": "a8e15d2645e6927ffec008f80b1d993a9c23fd7b9355779c0b316e768563e204",
+      "bytes": 3892,
+      "originalSha256": "1693551fb8639f81480f5954340000623b82a3436d2126640ce32c553af4b8d7",
+      "linkRebasing": [
+        {
+          "from": "development/sharepoint-migration.md",
+          "to": "b5c341272f49-sharepoint-migration.md"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": "../../docs/github-app-ownership.md"
+        },
+        {
+          "from": "iam-implementation.md",
+          "to": "../../docs/iam-implementation.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/3b027a46d5e6-iam-implementation.md",
+      "target": "documents/3b027a46d5e6-iam-implementation.md",
+      "sha256": "a06c6c3bd9ed12b4bb1d09e6bd85d160d9dbc715c440e47877e5f1c5e96fe90a",
+      "bytes": 9632,
+      "originalSha256": "04ed835075683de9107435f5c2859491694e2fa80cd2c2f42a92e1982e8c2ed0",
+      "linkRebasing": [
+        {
+          "from": "../infra/iam-plan.json",
+          "to": "../../infra/iam-plan.json"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/3f5663eae895-editor-ux-audit-2026-09-29.md",
+      "target": "documents/3f5663eae895-editor-ux-audit-2026-09-29.md",
+      "sha256": "89ed0f5b3ba340883ae23aef216c00523c3aa4cc402236e99c9741799af308f4",
+      "bytes": 11359
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/40424f8a0b5d-shapes.ttl",
+      "target": "documents/40424f8a0b5d-shapes.ttl",
+      "sha256": "9ba4dbb7a82ac739037c15e0f2787fed10f012c6b53a73c5602cb01fcc09e7eb",
+      "bytes": 4891
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/417284a3519f-course.md",
+      "target": "documents/417284a3519f-course.md",
+      "sha256": "a415df8efd5c8f3aa98190875360e13816da7132d86fd35abe100cbaa7cd52df",
+      "bytes": 26056
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/4708ef5ff77d-SECURITY.md",
+      "target": "documents/4708ef5ff77d-SECURITY.md",
+      "sha256": "7bb6a4c45e806d81741e39eeac0f5f021662c85edfd414ddcc5a27af46acf5c1",
+      "bytes": 1134,
+      "originalSha256": "96aeac151b9d917bb406577be479a07a3979f78abc39c6e3609f2b44bacb4a6f",
+      "linkRebasing": [
+        {
+          "from": "docs/product/README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/49edee8e4829-DESIGN.md",
+      "target": "documents/49edee8e4829-DESIGN.md",
+      "sha256": "4952d148f3f7ffc075b4d15ef785de2c6ef035b38cc713621a4d787bba83de0c",
+      "bytes": 12447,
+      "originalSha256": "f6258cfbb8d5af8e07caca472f67b1adf92e541371a80bcad37793475fb7e04f",
+      "linkRebasing": [
+        {
+          "from": "docs/design/microsoft-reference-audit.md",
+          "to": "../../docs/design/microsoft-reference-audit.md"
+        },
+        {
+          "from": "docs/development/README.md",
+          "to": "../../docs/development/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/4c26bef09886-ueberblick.md",
+      "target": "documents/4c26bef09886-ueberblick.md",
+      "sha256": "2530b45e15c67a4e69a6ef6a92864bfdfdbe045cedc8f8173b0c03fb80762843",
+      "bytes": 1993,
+      "originalSha256": "7ef8eaf54ac19f0789e8c80e42c55df44cd91f876a3e2aaf8ac4c5eb24b205cd",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/51b092f7aa9b-editor-roadmap.md",
+      "target": "documents/51b092f7aa9b-editor-roadmap.md",
+      "sha256": "0cdb1d5b5efaeeeda3842b5745e8b40c0a71bf246269a9c554c0313261956b4f",
+      "bytes": 15749,
+      "originalSha256": "3e251abbc1c0cc6384cc993277e2922e6af4a3b101e146ad6dd2e2b2d905b9cb",
+      "linkRebasing": [
+        {
+          "from": "../artifacts/sharepoint-host-20261030/0.3.0.0/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "development/sharepoint-migration.md",
+          "to": "b5c341272f49-sharepoint-migration.md"
+        },
+        {
+          "from": "development/eigenstaendige-funktionen.md",
+          "to": "../../docs/development/eigenstaendige-funktionen.md"
+        },
+        {
+          "from": "iam-implementation.md",
+          "to": "../../docs/iam-implementation.md"
+        },
+        {
+          "from": "../DESIGN.md",
+          "to": "../../DESIGN.md"
+        },
+        {
+          "from": "editor-integration-ci.md",
+          "to": "../../docs/editor-integration-ci.md"
+        },
+        {
+          "from": "../training/README.md",
+          "to": "../../training/README.md"
+        },
+        {
+          "from": "product/README.md",
+          "to": "../../docs/product/README.md"
+        },
+        {
+          "from": "iam-zielbild.md",
+          "to": "../../docs/iam-zielbild.md"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": "../../docs/github-app-ownership.md"
+        },
+        {
+          "from": "iam-zielbild.md",
+          "to": "../../docs/iam-zielbild.md"
+        },
+        {
+          "from": "usage-report.md",
+          "to": "../../docs/usage-report.md"
+        },
+        {
+          "from": "research/2026-10-06-editor-scope-semantic-books.md",
+          "to": "../../docs/research/2026-10-06-editor-scope-semantic-books.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/5c8c5c1f5049-README.md",
+      "target": "documents/5c8c5c1f5049-README.md",
+      "sha256": "ecca24bc8adb9129aee05f589e749cc7389a65e824b6fc9069954157c50344f9",
+      "bytes": 1064,
+      "originalSha256": "77962ea30f30a74a60112c624372aa8f314b3098bd05ac07bfe132108a07b98c",
+      "linkRebasing": [
+        {
+          "from": "ueberblick.md",
+          "to": "../../docs/product/ueberblick.md"
+        },
+        {
+          "from": "einstieg.md",
+          "to": "../../docs/product/einstieg.md"
+        },
+        {
+          "from": "modell.md",
+          "to": "../../docs/product/modell.md"
+        },
+        {
+          "from": "pflege.md",
+          "to": "../../docs/product/pflege.md"
+        },
+        {
+          "from": "felder.md",
+          "to": "../../docs/product/felder.md"
+        },
+        {
+          "from": "pruefen.md",
+          "to": "../../docs/product/pruefen.md"
+        },
+        {
+          "from": "rollen.md",
+          "to": "../../docs/product/rollen.md"
+        },
+        {
+          "from": "fehler.md",
+          "to": "../../docs/product/fehler.md"
+        },
+        {
+          "from": "sharepoint.md",
+          "to": "f0b00f2d80f2-sharepoint.md"
+        },
+        {
+          "from": "allgemeine-rdf-pflege.md",
+          "to": "d0c83868b74e-allgemeine-rdf-pflege.md"
+        },
+        {
+          "from": "teams-arbeitsraum.md",
+          "to": "74b2010c0d9f-teams-arbeitsraum.md"
+        },
+        {
+          "from": "auto-ontology-oracle.md",
+          "to": "834a9d57cbe0-auto-ontology-oracle.md"
+        },
+        {
+          "from": "auto-ontology-modelle.md",
+          "to": "9b1a1548f32e-auto-ontology-modelle.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/668f6ce75538-AGENTS.md",
+      "target": "documents/668f6ce75538-AGENTS.md",
+      "sha256": "97863c7a95bb55ce02ef2e306cb0c4e821a88074e95d5af230d398f4763b7060",
+      "bytes": 1119
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/698f90e3ce5b-README.md",
+      "target": "documents/698f90e3ce5b-README.md",
+      "sha256": "0787ba589e4c6bb7454dd33b6610d324a70f9f8c145c8110ec2b62c2bbb8cde9",
+      "bytes": 1294,
+      "originalSha256": "d102c72de83531ecb30a1dbe335f61f2f8f18a10169052123bfc0f396a20e6e6",
+      "linkRebasing": [
+        {
+          "from": "knowledge.ttl",
+          "to": "8210fd540cf7-knowledge.ttl"
+        },
+        {
+          "from": "output-paths.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "migration-baseline.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "project.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/6a525cc6de77-iam-zielbild.md",
+      "target": "documents/6a525cc6de77-iam-zielbild.md",
+      "sha256": "e08160a86ef720d4a57d6ceb214bc9ba3f7d4a46b3cc7f4ac853c58c7ed9f84c",
+      "bytes": 10469,
+      "originalSha256": "eee61e22b9919d1da48a8cabd379092aa32696182dab3e4989bc99354439c0bb",
+      "linkRebasing": [
+        {
+          "from": "iam-implementation.md",
+          "to": "../../docs/iam-implementation.md"
+        },
+        {
+          "from": "operator-identities.md",
+          "to": "../../docs/operator-identities.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/6d2cbd09f05a-felder.md",
+      "target": "documents/6d2cbd09f05a-felder.md",
+      "sha256": "2bd592820a77a8d97bd020799aa0811af18e351274ca5ae5c79bd8fd33da1a7f",
+      "bytes": 2022,
+      "originalSha256": "2ba90a8a216bfdeca864f2ef5d7934820761b35db5f26e620774c8129f254557",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/74b2010c0d9f-teams-arbeitsraum.md",
+      "target": "documents/74b2010c0d9f-teams-arbeitsraum.md",
+      "sha256": "60043f6155c0b98083adaec2336aab05160979db5fc8e9c40a4f6339a184c6a3",
+      "bytes": 2354,
+      "originalSha256": "67c39d65e712c1f135ca5050a3d131e602eb732db18ebd008dfcac181bd4902e",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/753aa757e80b-microsoft-reference-audit.md",
+      "target": "documents/753aa757e80b-microsoft-reference-audit.md",
+      "sha256": "67ef203d361eeec14004787669d78a8a9a684400de416ccb02b49ae87b02cf01",
+      "bytes": 9879
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/75ee9bab4627-usage-report.md",
+      "target": "documents/75ee9bab4627-usage-report.md",
+      "sha256": "d18d9d6f1de60d511449683e9fffbdf37cbfa8282a246a1d3a5f8cf4d9db1975",
+      "bytes": 4919,
+      "originalSha256": "5517c41e53bd6c0e2e8fd0ce644d60b18df42b66fb299410bf7b12ad3739dbf3",
+      "linkRebasing": [
+        {
+          "from": "operator-identities.md",
+          "to": "../../docs/operator-identities.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/8210fd540cf7-knowledge.ttl",
+      "target": "documents/8210fd540cf7-knowledge.ttl",
+      "sha256": "c3f7c401d79a19e2aa77f3ec29193ad58376968f6c4f45dfc219dac67f63bac3",
+      "bytes": 210114,
+      "originalSha256": "3f34d2d415e1ee380155ebba7d026fb6f9a547f52a81234340b03bbe3e5f8a44",
+      "linkRebasing": [
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/0.3.0.0/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/live-browser.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/live-readonly.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/browser/sharepoint-host/sac8-live-saved.png",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/deployment-enable-catalog.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/deployment-deploy.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/page-provisioning.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../operator-identities.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../sharepoint/README.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "SECURITY.md",
+          "to": "../../SECURITY.md"
+        },
+        {
+          "from": "AGENTS.md",
+          "to": "../../AGENTS.md"
+        },
+        {
+          "from": "DESIGN.md",
+          "to": "../../DESIGN.md"
+        },
+        {
+          "from": "docs/data-contract.md",
+          "to": "../../docs/data-contract.md"
+        },
+        {
+          "from": "README.md",
+          "to": "../../README.md"
+        },
+        {
+          "from": "NOTICE",
+          "to": "../../NOTICE"
+        },
+        {
+          "from": "AUTHORS.md",
+          "to": "../../AUTHORS.md"
+        },
+        {
+          "from": "TRADEMARK.md",
+          "to": "../../TRADEMARK.md"
+        },
+        {
+          "from": "docs/design/microsoft-reference-audit.md",
+          "to": "../../docs/design/microsoft-reference-audit.md"
+        },
+        {
+          "from": "docs/development/README.md",
+          "to": "../../docs/development/README.md"
+        },
+        {
+          "from": "artifacts/sharepoint-host-20261030/0.3.0.0/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "docs/development/sharepoint-migration.md",
+          "to": "b5c341272f49-sharepoint-migration.md"
+        },
+        {
+          "from": "sharepoint/README.md",
+          "to": "c1ce612c06d4-README.md"
+        },
+        {
+          "from": "artifacts/sharepoint-host-20261030/0.3.0.0/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "docs/product/README.md",
+          "to": "../../docs/product/README.md"
+        },
+        {
+          "from": "training/README.md",
+          "to": "../../training/README.md"
+        },
+        {
+          "from": "DESIGN.md",
+          "to": "../../DESIGN.md"
+        },
+        {
+          "from": "docs/development/README.md",
+          "to": "../../docs/development/README.md"
+        },
+        {
+          "from": "docs/data-repositories-and-users.md",
+          "to": "../../docs/data-repositories-and-users.md"
+        },
+        {
+          "from": "docs/github-app-ownership.md",
+          "to": "../../docs/github-app-ownership.md"
+        },
+        {
+          "from": "docs/data-contract.md",
+          "to": "../../docs/data-contract.md"
+        },
+        {
+          "from": "docs/editor-hosting.md",
+          "to": "../../docs/editor-hosting.md"
+        },
+        {
+          "from": "docs/editor-produktstand.md",
+          "to": "../../docs/editor-produktstand.md"
+        },
+        {
+          "from": "docs/migration.md",
+          "to": "../../docs/migration.md"
+        },
+        {
+          "from": "docs/development/README.md#produkthilfe-und-training-pflegen",
+          "to": "../../docs/development/README.md#produkthilfe-und-training-pflegen"
+        },
+        {
+          "from": "docs/editor-integration-ci.md",
+          "to": "../../docs/editor-integration-ci.md"
+        },
+        {
+          "from": "LICENSES/README.md",
+          "to": "../../LICENSES/README.md"
+        },
+        {
+          "from": "NOTICE",
+          "to": "../../NOTICE"
+        },
+        {
+          "from": "AUTHORS.md",
+          "to": "../../AUTHORS.md"
+        },
+        {
+          "from": "TRADEMARK.md",
+          "to": "../../TRADEMARK.md"
+        },
+        {
+          "from": "CONTRIBUTING.md",
+          "to": "../../CONTRIBUTING.md"
+        },
+        {
+          "from": "CODE_OF_CONDUCT.md",
+          "to": "../../CODE_OF_CONDUCT.md"
+        },
+        {
+          "from": "SECURITY.md",
+          "to": "../../SECURITY.md"
+        },
+        {
+          "from": "docs/custom-domain.md",
+          "to": "../../docs/custom-domain.md"
+        },
+        {
+          "from": "docs/product/README.md",
+          "to": "../../docs/product/README.md"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "iam-implementation.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "data-contract.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "editor-user-onboarding.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "iam-zielbild.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sharepoint-migration.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../sharepoint/README.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../product/README.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "eigenstaendige-funktionen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../operator-identities.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../editor-hosting.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../github-app-ownership.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../data-repositories-and-users.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../editor-user-onboarding.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../iam-zielbild.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../iam-implementation.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../usage-report.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../data-contract.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../editor-integration-ci.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../custom-domain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../migration.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../editor-produktstand.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../editor-roadmap.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../product/handbook.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../research/2026-10-03-ontology-training.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "eigenstaendige-funktionen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sharepoint-migration.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "development/sharepoint-migration.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "iam-implementation.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "custom-domain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "editor-user-onboarding.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "iam-zielbild.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "usage-report.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../Dockerfile",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../scripts/register_github_app.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../scripts/recover_github_app_secret.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "editor-integration-ci.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "editor-roadmap.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "editor-produktstand.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../DESIGN.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "editor-hosting.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../tests/smoke.browser.spec.mjs",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../tests/integration/editor.browser.spec.mjs",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "editor-integration-ci.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "editor-user-onboarding.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "editor-roadmap.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../artifacts/sharepoint-host-20261030/0.3.0.0/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "development/sharepoint-migration.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "development/eigenstaendige-funktionen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "iam-implementation.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../DESIGN.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "editor-integration-ci.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../training/README.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "product/README.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "iam-zielbild.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "iam-zielbild.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "usage-report.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "research/2026-10-06-editor-scope-semantic-books.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "iam-implementation.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "iam-zielbild.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../infra/iam-plan.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "iam-implementation.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "operator-identities.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "development/sharepoint-migration.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "iam-implementation.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "operator-identities.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "rdf/knowledge.ttl",
+          "to": "8210fd540cf7-knowledge.ttl"
+        },
+        {
+          "from": "rdf/README.md",
+          "to": "698f90e3ce5b-README.md"
+        }
+      ],
+      "prePublicationSha256": "0e337b09da812310693c7054c55d04741e2b77c9e6641bf20cb5a348bce7058a",
+      "publication": {
+        "mode": "public-placeholder",
+        "privateOriginal": "local-only/publication-originals/documents/8210fd540cf7-knowledge.ttl",
+        "reason": "Contains internal repository references or real account/deployment details; complete source retained locally and excluded from Git"
+      }
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/825231bb92d8-fehler.md",
+      "target": "documents/825231bb92d8-fehler.md",
+      "sha256": "a1af49bf471a6ca7c56221ee9082f9b8c28104cef302295c2feaef1a655076c2",
+      "bytes": 3221,
+      "originalSha256": "8c9606b98a4565f8b67d135bd044fad1371d1a5ca6f2e86de4b41a38e32f0c4e",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/834a9d57cbe0-auto-ontology-oracle.md",
+      "target": "documents/834a9d57cbe0-auto-ontology-oracle.md",
+      "sha256": "17841eee6f0e2911a9befebca88c8d0a13ba811e69509bd9126be5b436560ae2",
+      "bytes": 3266,
+      "originalSha256": "88cb48cef42cca29d6dbac212593d02cf1ebebfee2875ca8e6cdbcde43697f59",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/8736fd87a8e2-operator-identities.md",
+      "target": "documents/8736fd87a8e2-operator-identities.md",
+      "sha256": "5204650dbea8093fe13f33551b768aaf88da1d21c88ce11f01c1e4ae4c3b1223",
+      "bytes": 4686
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/8adaeed64016-2026-10-06-editor-scope-semantic-books.md",
+      "target": "documents/8adaeed64016-2026-10-06-editor-scope-semantic-books.md",
+      "sha256": "18be7b817c0231b57dbbea714d773aa871d22988ec78057b360a6068b6d2b6b3",
+      "bytes": 4345
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/8bed08055f1d-data-contract.md",
+      "target": "documents/8bed08055f1d-data-contract.md",
+      "sha256": "c4aeec735a846ee34b9b99b64583dc45f4f036799e9b91cf949f540988166ee4",
+      "bytes": 2631
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/906e49be705c-instructions.ttl",
+      "target": "documents/906e49be705c-instructions.ttl",
+      "sha256": "6a1758f59c10987598168909f009b4527f511e050437ead5607b0e34d33fd084",
+      "bytes": 2207
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/92408bd245c0-pruefen.md",
+      "target": "documents/92408bd245c0-pruefen.md",
+      "sha256": "0d02547771fc779663ac972ef6fa45029816f9b6dd6d747707ead507c40a7777",
+      "bytes": 1819,
+      "originalSha256": "fd35cdbad6685424e92a403a47b1a1d0ac7172489432b59e7247267e4c7ce5a8",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/9b1a1548f32e-auto-ontology-modelle.md",
+      "target": "documents/9b1a1548f32e-auto-ontology-modelle.md",
+      "sha256": "867ad5472336b9d17ded035a223e3a742d62f0210adfd10f20e2dcd7e99f1fa1",
+      "bytes": 3437,
+      "originalSha256": "37868c92aebbb5b9481bc833e9f2909a7f96d55053528f03e9deabb2ed211886",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/a2a76083e582-editor-integration-ci.md",
+      "target": "documents/a2a76083e582-editor-integration-ci.md",
+      "sha256": "192e5922b6486f6920a2fdda2803473ed7665edfb0695c99bd6b796a082c22c9",
+      "bytes": 3598,
+      "originalSha256": "521987a785fe99b8dee8eb2f2a3272faa6d10f6b5e4d68daed4894ed56266735",
+      "linkRebasing": [
+        {
+          "from": "editor-roadmap.md",
+          "to": "../../docs/editor-roadmap.md"
+        },
+        {
+          "from": "editor-produktstand.md",
+          "to": "../../docs/editor-produktstand.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/a2e654f8f187-custom-domain.md",
+      "target": "documents/a2e654f8f187-custom-domain.md",
+      "sha256": "451011f1b0538f32fed188e576ca95c395c9fc9e71f24ac7abd24be3a271fb3a",
+      "bytes": 6270,
+      "originalSha256": "7b849185abe6d3c9c7473774c1b31ff53c419f46cc052bd9330112a346133764",
+      "linkRebasing": [
+        {
+          "from": "github-app-ownership.md",
+          "to": "../../docs/github-app-ownership.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/a7dfd556272f-bearbeitungshilfen-pruefung.md",
+      "target": "documents/a7dfd556272f-bearbeitungshilfen-pruefung.md",
+      "sha256": "b7da9c537b5b80de9ec290d5ca104390930bbc1b957a2517112e9232a15fc4a7",
+      "bytes": 2517,
+      "originalSha256": "d93d005653879859c15d2996f4a1e03da951c18cbe312b60ab8f1e151a89bda7",
+      "linkRebasing": [
+        {
+          "from": "eigenstaendige-funktionen.md",
+          "to": "../../docs/development/eigenstaendige-funktionen.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/ac237a1a06a9-editor-produktstand.md",
+      "target": "documents/ac237a1a06a9-editor-produktstand.md",
+      "sha256": "1a2ddd3dc7676af473f1a2b5445b7551623da3434f200a3ba196e26daa1f5d63",
+      "bytes": 8046,
+      "originalSha256": "37dc0c7ed87306e91f8b2f08d5c6b8c9f82caebdd3da041f13aefc5be55ec240",
+      "linkRebasing": [
+        {
+          "from": "../DESIGN.md",
+          "to": "../../DESIGN.md"
+        },
+        {
+          "from": "editor-hosting.md",
+          "to": "../../docs/editor-hosting.md"
+        },
+        {
+          "from": "../tests/smoke.browser.spec.mjs",
+          "to": "../../tests/smoke.browser.spec.mjs"
+        },
+        {
+          "from": "../tests/integration/editor.browser.spec.mjs",
+          "to": "../../tests/integration/editor.browser.spec.mjs"
+        },
+        {
+          "from": "editor-integration-ci.md",
+          "to": "../../docs/editor-integration-ci.md"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": "../../docs/github-app-ownership.md"
+        },
+        {
+          "from": "editor-user-onboarding.md",
+          "to": "../../docs/editor-user-onboarding.md"
+        },
+        {
+          "from": "editor-roadmap.md",
+          "to": "../../docs/editor-roadmap.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/b4a34df5c531-editor-user-onboarding.md",
+      "target": "documents/b4a34df5c531-editor-user-onboarding.md",
+      "sha256": "63c52548a7965bfc103e1a69d0cd804e31926fe1d24277f6af750f4bfbaafdf5",
+      "bytes": 5105,
+      "originalSha256": "ab4de36c2b95a0e96192c825aa13cf9f9509105f14a84d5c4a6034192926a2cd",
+      "linkRebasing": [
+        {
+          "from": "iam-implementation.md",
+          "to": "../../docs/iam-implementation.md"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": "../../docs/github-app-ownership.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/b5c341272f49-sharepoint-migration.md",
+      "target": "documents/b5c341272f49-sharepoint-migration.md",
+      "sha256": "c59412096e5aaf19afc442d9f6d6e353b3335c5ad754b29508a44d335912073d",
+      "bytes": 10280,
+      "originalSha256": "2f1f9c5f4a32cfe5e0f2dff65dd3c171f7294e455c9091b2bdc1f46085e2c820",
+      "linkRebasing": [
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/0.3.0.0/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/live-browser.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/live-readonly.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/browser/sharepoint-host/sac8-live-saved.png",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/deployment-enable-catalog.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/deployment-deploy.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/page-provisioning.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../operator-identities.md",
+          "to": "../../docs/operator-identities.md"
+        },
+        {
+          "from": "../../sharepoint/README.md",
+          "to": "c1ce612c06d4-README.md"
+        },
+        {
+          "from": "../../artifacts/sharepoint-host-20261030/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ],
+      "prePublicationSha256": "23627a967caf350c22425ea05fb92e8ae83b597571f62367a971ed848441e2de",
+      "publication": {
+        "mode": "public-placeholder",
+        "privateOriginal": "local-only/publication-originals/documents/b5c341272f49-sharepoint-migration.md",
+        "reason": "Contains internal repository references or real account/deployment details; complete source retained locally and excluded from Git"
+      }
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/b79c67bd1dca-CONTRIBUTING.md",
+      "target": "documents/b79c67bd1dca-CONTRIBUTING.md",
+      "sha256": "c979ab27066cc53e4136a7c88d35c421cd3642ee394c1da3687637f927eeee10",
+      "bytes": 1846,
+      "originalSha256": "e4948f4a174230f1708a011e562c525516b3cc419ebb63e1b415c0ced56b0332",
+      "linkRebasing": [
+        {
+          "from": "SECURITY.md",
+          "to": "../../SECURITY.md"
+        },
+        {
+          "from": "AGENTS.md",
+          "to": "../../AGENTS.md"
+        },
+        {
+          "from": "DESIGN.md",
+          "to": "../../DESIGN.md"
+        },
+        {
+          "from": "docs/data-contract.md",
+          "to": "../../docs/data-contract.md"
+        },
+        {
+          "from": "README.md",
+          "to": "../../README.md"
+        },
+        {
+          "from": "NOTICE",
+          "to": "../../NOTICE"
+        },
+        {
+          "from": "AUTHORS.md",
+          "to": "../../AUTHORS.md"
+        },
+        {
+          "from": "TRADEMARK.md",
+          "to": "../../TRADEMARK.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/ba8ba3d9e84a-eigenstaendige-funktionen.md",
+      "target": "documents/ba8ba3d9e84a-eigenstaendige-funktionen.md",
+      "sha256": "e35ee90caf8d8f4d33f7cca30668d23bfd9c176f4904ee4ae2187752d6e5018d",
+      "bytes": 5636,
+      "originalSha256": "0b3a598fc5b583d733d59ebeb573340640430c1b21742c9a79d4ebe1cbd2863f",
+      "linkRebasing": [
+        {
+          "from": "sharepoint-migration.md",
+          "to": "b5c341272f49-sharepoint-migration.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/c1ce612c06d4-README.md",
+      "target": "documents/c1ce612c06d4-README.md",
+      "sha256": "0f269f803852e4b0e16caba90acae4b555adef03f27487bf7c4449c758123d4a",
+      "bytes": 9056,
+      "originalSha256": "71eeb9308712acf831cfb34e0579bfbb97a4d1ec9a2726eff14ce77dd7fd7dfc",
+      "linkRebasing": [
+        {
+          "from": "../artifacts/sharepoint-host-20261030/0.3.0.0/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/development/sharepoint-migration.md",
+          "to": "b5c341272f49-sharepoint-migration.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/c5beec6362c6-github-app-ownership.md",
+      "target": "documents/c5beec6362c6-github-app-ownership.md",
+      "sha256": "9aac506a6e7dccb8e0ba2f1fe2230b2d6af9e502da3654583203c11b90bdd9bd",
+      "bytes": 7504,
+      "originalSha256": "ded02ea6689006502de62f7d168ea8f5eab36e99b0fd7f7007c52560a1b6c1f6",
+      "linkRebasing": [
+        {
+          "from": "iam-zielbild.md",
+          "to": "../../docs/iam-zielbild.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/cc95459bfec4-data-repositories-and-users.md",
+      "target": "documents/cc95459bfec4-data-repositories-and-users.md",
+      "sha256": "314a5331dcc3d241d77a1f9ead84e4ac01d1e2242e1d4072ff2132ac455a5078",
+      "bytes": 5887,
+      "originalSha256": "d60e640be45c9ce0f1f22d7a3fc198c0f9c23ac1292fadaad513d70651cfc8a9",
+      "linkRebasing": [
+        {
+          "from": "iam-implementation.md",
+          "to": "../../docs/iam-implementation.md"
+        },
+        {
+          "from": "github-app-ownership.md",
+          "to": "../../docs/github-app-ownership.md"
+        },
+        {
+          "from": "data-contract.md",
+          "to": "../../docs/data-contract.md"
+        },
+        {
+          "from": "editor-user-onboarding.md",
+          "to": "../../docs/editor-user-onboarding.md"
+        },
+        {
+          "from": "iam-zielbild.md",
+          "to": "../../docs/iam-zielbild.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/d0c83868b74e-allgemeine-rdf-pflege.md",
+      "target": "documents/d0c83868b74e-allgemeine-rdf-pflege.md",
+      "sha256": "ec9e360f2e585a35af808f81768f0c1a50ac460d72a5c2dae750133ce8b2153f",
+      "bytes": 22546,
+      "originalSha256": "5c23e795654376891fa5223c236c83b7261509633b2f8bf1629f26e122bda5b4",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/d6039e727998-pflege.md",
+      "target": "documents/d6039e727998-pflege.md",
+      "sha256": "7b7f03447e89b64d0cd347a779ed8152ba9e26be8b0cd5bef3869edb9c0ea244",
+      "bytes": 3421,
+      "originalSha256": "9d01ee95e2100a05a7273625eeaf41dbab3b7a181a4c2e4907ac36ad6c1ebe8d",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/d7f83f49f9de-einstieg.md",
+      "target": "documents/d7f83f49f9de-einstieg.md",
+      "sha256": "2319efc0b66f02ad14b3527ac4f4229b2e467f7c4fda74876457cc3c1cd35805",
+      "bytes": 3232,
+      "originalSha256": "64ac43da0a7b4d93a16ae871bbfda3469f62b92e199b6878c631e1005264bc36",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/d8fb368a21cb-README.md",
+      "target": "documents/d8fb368a21cb-README.md",
+      "sha256": "808fe8a9b5361bcb269f1c3386eecc5b8b14c647a6b89394bbf9b874cbf37f5f",
+      "bytes": 10721,
+      "originalSha256": "82fae0c04efd6cf81a0154a711eafa99212035e34509f7455a740fd4276339bf",
+      "linkRebasing": [
+        {
+          "from": "artifacts/sharepoint-host-20261030/0.3.0.0/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "docs/development/sharepoint-migration.md",
+          "to": "b5c341272f49-sharepoint-migration.md"
+        },
+        {
+          "from": "sharepoint/README.md",
+          "to": "c1ce612c06d4-README.md"
+        },
+        {
+          "from": "artifacts/sharepoint-host-20261030/0.3.0.0/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "docs/product/README.md",
+          "to": "../../docs/product/README.md"
+        },
+        {
+          "from": "training/README.md",
+          "to": "../../training/README.md"
+        },
+        {
+          "from": "DESIGN.md",
+          "to": "../../DESIGN.md"
+        },
+        {
+          "from": "docs/development/README.md",
+          "to": "../../docs/development/README.md"
+        },
+        {
+          "from": "docs/data-repositories-and-users.md",
+          "to": "../../docs/data-repositories-and-users.md"
+        },
+        {
+          "from": "docs/github-app-ownership.md",
+          "to": "../../docs/github-app-ownership.md"
+        },
+        {
+          "from": "docs/data-contract.md",
+          "to": "../../docs/data-contract.md"
+        },
+        {
+          "from": "docs/editor-hosting.md",
+          "to": "../../docs/editor-hosting.md"
+        },
+        {
+          "from": "docs/editor-produktstand.md",
+          "to": "../../docs/editor-produktstand.md"
+        },
+        {
+          "from": "docs/migration.md",
+          "to": "../../docs/migration.md"
+        },
+        {
+          "from": "docs/development/README.md#produkthilfe-und-training-pflegen",
+          "to": "../../docs/development/README.md#produkthilfe-und-training-pflegen"
+        },
+        {
+          "from": "docs/editor-integration-ci.md",
+          "to": "../../docs/editor-integration-ci.md"
+        },
+        {
+          "from": "LICENSES/README.md",
+          "to": "../../LICENSES/README.md"
+        },
+        {
+          "from": "NOTICE",
+          "to": "../../NOTICE"
+        },
+        {
+          "from": "AUTHORS.md",
+          "to": "../../AUTHORS.md"
+        },
+        {
+          "from": "TRADEMARK.md",
+          "to": "../../TRADEMARK.md"
+        },
+        {
+          "from": "CONTRIBUTING.md",
+          "to": "../../CONTRIBUTING.md"
+        },
+        {
+          "from": "CODE_OF_CONDUCT.md",
+          "to": "../../CODE_OF_CONDUCT.md"
+        },
+        {
+          "from": "SECURITY.md",
+          "to": "../../SECURITY.md"
+        },
+        {
+          "from": "docs/custom-domain.md",
+          "to": "../../docs/custom-domain.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/db1257312671-README.md",
+      "target": "documents/db1257312671-README.md",
+      "sha256": "67b0fa90f380a76be55df81e3c1c4fef8dfac0b58b3b83e18fcc0329e6db1e46",
+      "bytes": 2288,
+      "originalSha256": "e1b1e10b7c957981d2f0abe27f8ead05da6a6720ebf097fee72baa569a87f969",
+      "linkRebasing": [
+        {
+          "from": "course.md",
+          "to": "../../training/course.md"
+        },
+        {
+          "from": "../docs/product/README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/db22d2c8cab0-README.md",
+      "target": "documents/db22d2c8cab0-README.md",
+      "sha256": "503280070fa9f772a97fd7364054dd014ab00ff75d5af1297e2f5cb333ef491c",
+      "bytes": 1409,
+      "originalSha256": "6acdb8c4f9c641c38ee3f8bffca36189d7f3c6f3b33128f435ecd5ea01b1e07e",
+      "linkRebasing": [
+        {
+          "from": "AGPL-3.0-or-later.txt",
+          "to": "../../LICENSES/AGPL-3.0-or-later.txt"
+        },
+        {
+          "from": "AGPL-3.0-or-later.txt",
+          "to": "../../LICENSES/AGPL-3.0-or-later.txt"
+        },
+        {
+          "from": "../docs/design/assets/fluent/LICENSE",
+          "to": "../../docs/design/assets/fluent/LICENSE"
+        },
+        {
+          "from": "CC-BY-4.0.txt",
+          "to": "../../LICENSES/CC-BY-4.0.txt"
+        },
+        {
+          "from": "CC-BY-4.0.txt",
+          "to": "../../LICENSES/CC-BY-4.0.txt"
+        },
+        {
+          "from": "../NOTICE",
+          "to": "../../NOTICE"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/dcc82014eb60-AUTHORS.md",
+      "target": "documents/dcc82014eb60-AUTHORS.md",
+      "sha256": "d281b1b36be3fc16cffdf24fd781428936aa1fca3af3bda8a4b4681e13b14379",
+      "bytes": 690,
+      "originalSha256": "67f23ac856f731987d35767324bd0162645f3b603a7c490475bacc338bc3bda6",
+      "linkRebasing": [
+        {
+          "from": "LICENSES/README.md",
+          "to": "../../LICENSES/README.md"
+        },
+        {
+          "from": "NOTICE",
+          "to": "../../NOTICE"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/dfcee9131e0d-shared-graph-service.md",
+      "target": "documents/dfcee9131e0d-shared-graph-service.md",
+      "sha256": "39f820cb1c52ed44f12a91b7429a52806a5de29a2c77fc706485301a81a62b81",
+      "bytes": 24931
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/e5506bb73164-modell.md",
+      "target": "documents/e5506bb73164-modell.md",
+      "sha256": "afd884fe7aec12d2135966050388456b23dae6b224c9c10778c20e02b644b71b",
+      "bytes": 2132,
+      "originalSha256": "ea77f7bc4f40c398af0818d382562ec52fdc8c215896542e7a5c7c1ada32c73b",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/eb5978643c90-README.md",
+      "target": "documents/eb5978643c90-README.md",
+      "sha256": "b986ec00f882f0390689c9a64f0646e86d6634149b92314edd72f32de020d868",
+      "bytes": 5861,
+      "originalSha256": "abaab34e36faba71d5cc063e2a2b1ff446af3b0716d8c65ebf0a411db2bd3d34",
+      "linkRebasing": [
+        {
+          "from": "sharepoint-migration.md",
+          "to": "b5c341272f49-sharepoint-migration.md"
+        },
+        {
+          "from": "../../sharepoint/README.md",
+          "to": "c1ce612c06d4-README.md"
+        },
+        {
+          "from": "../product/README.md",
+          "to": "../../docs/product/README.md"
+        },
+        {
+          "from": "eigenstaendige-funktionen.md",
+          "to": "../../docs/development/eigenstaendige-funktionen.md"
+        },
+        {
+          "from": "../operator-identities.md",
+          "to": "../../docs/operator-identities.md"
+        },
+        {
+          "from": "../editor-hosting.md",
+          "to": "../../docs/editor-hosting.md"
+        },
+        {
+          "from": "../github-app-ownership.md",
+          "to": "../../docs/github-app-ownership.md"
+        },
+        {
+          "from": "../data-repositories-and-users.md",
+          "to": "../../docs/data-repositories-and-users.md"
+        },
+        {
+          "from": "../editor-user-onboarding.md",
+          "to": "../../docs/editor-user-onboarding.md"
+        },
+        {
+          "from": "../iam-zielbild.md",
+          "to": "../../docs/iam-zielbild.md"
+        },
+        {
+          "from": "../iam-implementation.md",
+          "to": "../../docs/iam-implementation.md"
+        },
+        {
+          "from": "../usage-report.md",
+          "to": "../../docs/usage-report.md"
+        },
+        {
+          "from": "../data-contract.md",
+          "to": "../../docs/data-contract.md"
+        },
+        {
+          "from": "../editor-integration-ci.md",
+          "to": "../../docs/editor-integration-ci.md"
+        },
+        {
+          "from": "../custom-domain.md",
+          "to": "../../docs/custom-domain.md"
+        },
+        {
+          "from": "../migration.md",
+          "to": "../../docs/migration.md"
+        },
+        {
+          "from": "../editor-produktstand.md",
+          "to": "../../docs/editor-produktstand.md"
+        },
+        {
+          "from": "../editor-roadmap.md",
+          "to": "../../docs/editor-roadmap.md"
+        },
+        {
+          "from": "shared-graph-service.md",
+          "to": "dfcee9131e0d-shared-graph-service.md"
+        },
+        {
+          "from": "../product/handbook.json",
+          "to": "../../docs/product/handbook.json"
+        },
+        {
+          "from": "../research/2026-10-03-ontology-training.md",
+          "to": "../../docs/research/2026-10-03-ontology-training.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/documents/f0b00f2d80f2-sharepoint.md",
+      "target": "documents/f0b00f2d80f2-sharepoint.md",
+      "sha256": "3ffa451a416f412922026c31282791c75085cc791ae3efd1f95d124b06c4296e",
+      "bytes": 4183,
+      "originalSha256": "d8dc04a620ff28167532ed03a71abb15a1d09489683be20697f7e5b5c8262f2b",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../docs/product/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/README.md",
+      "target": "IMPORTED_INDEX.md",
+      "sha256": "9fe164e46df0529e2bb2fb958631fffa95d439c9df6c4d593e333b31ecd1915f",
+      "bytes": 6957
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/rules/project-rule-1.md",
+      "target": "rules/project-rule-1.md",
+      "sha256": "393f3f75c0f4df37082ff8d6a5a03cf9f7690f2a53b3c60dd27c4160334e87a0",
+      "bytes": 23
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/rules/project-rule-2.md",
+      "target": "rules/project-rule-2.md",
+      "sha256": "b79162a37b98634678bb734cddf4a17cc82333042a4297f7b6db94f4c3cebb35",
+      "bytes": 5498
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-editor8-c549f659/rules/project-rule-3.md",
+      "target": "rules/project-rule-3.md",
+      "sha256": "5d66e6660b80b838509a438030abb9a0534e47bd64a2f9bb702c6a20bee46d06",
+      "bytes": 414,
+      "originalSha256": "44076d794ab55a199282d51f92c118f0e66e1cc67e3c8b242aa9c80235cfb3e9",
+      "linkRebasing": [
+        {
+          "from": "rdf/knowledge.ttl",
+          "to": "../documents/8210fd540cf7-knowledge.ttl"
+        },
+        {
+          "from": "rdf/README.md",
+          "to": "../documents/698f90e3ce5b-README.md"
+        }
+      ]
+    }
+  ],
+  "linkNormalization": "Relative links rebased for the project-owned location. Unpublished historical sources remain text references. originalSha256 retains the verified imported-byte digest.",
+  "publicExportPolicy": "Internal repository/account/deployment source documents remain local-only. Public placeholders preserve their ownership and provenance without exposing source literals."
+}
